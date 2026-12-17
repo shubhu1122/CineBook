@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs><linearGradient id="dawn" x2="0" y2="1"><stop stop-color="#282144"/><stop offset=".55" stop-color="#cf7757"/><stop offset="1" stop-color="#f2c079"/></linearGradient></defs>
+  <rect width="400" height="600" fill="url(#dawn)"/>
+  <circle cx="200" cy="265" r="100" fill="#ffe2a0" opacity=".88"/>
+  <path d="M0 390 96 320l72 53 89-102 75 86 68-48v291H0Z" fill="#433045"/>
+  <path d="M0 460q80-38 160 0t160 0 80 0v140H0Z" fill="#1d2534"/>
+  <path d="M200 225c-69 56-69 168 0 222m0-222c69 56 69 168 0 222m-28-190h56m-61 152h66" fill="none" stroke="#fff0c7" stroke-width="5" opacity=".9"/>
+  <path d="M193 320h14v145h-14zM176 465h48v12h-48z" fill="#f2c079"/>
+  <text x="200" y="525" fill="#fff3d4" font-family="Georgia,serif" font-size="37" font-weight="700" text-anchor="middle" letter-spacing="4">RAMAYANA</text>
+  <text x="200" y="563" fill="#ffe0a2" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="middle" letter-spacing="5">PART ONE</text>
+</svg>

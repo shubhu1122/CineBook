@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineBook | Online Movie Ticket Booking</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">C</span> CineBook</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="#movies">Movies</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-slide active" data-movie="superman" style="background-image: linear-gradient(90deg, rgba(13, 13, 17, .98), rgba(13, 13, 17, .72) 55%, rgba(13, 13, 17, .18)), url('images/top_movie_posters/superman.jpg')">
+        <div class="hero-content">
+          <p class="eyebrow">YOUR NEXT MOVIE NIGHT STARTS HERE</p>
+          <h1>Book Your Movie<br>Tickets Online</h1>
+          <p class="hero-movie-title">Superman</p>
+          <p>Find your next favourite film, pick your seats, and enjoy the show.</p>
+          <a class="button button-primary" href="#movies">Explore Movies</a>
+        </div>
+      </div>
+      <div class="hero-slide" data-movie="f1" style="background-image: linear-gradient(90deg, rgba(13, 13, 17, .98), rgba(13, 13, 17, .72) 55%, rgba(13, 13, 17, .18)), url('images/top_movie_posters/f1.jpg')">
+        <div class="hero-content">
+          <p class="eyebrow">YOUR NEXT MOVIE NIGHT STARTS HERE</p>
+          <h1>Book Your Movie<br>Tickets Online</h1>
+          <p class="hero-movie-title">F1</p>
+          <p>Feel the speed. Choose your seats and enjoy the show.</p>
+          <a class="button button-primary" href="#movies">Explore Movies</a>
+        </div>
+      </div>
+      <div class="hero-slide" data-movie="jurassic-world-rebirth" style="background-image: linear-gradient(90deg, rgba(13, 13, 17, .98), rgba(13, 13, 17, .72) 55%, rgba(13, 13, 17, .18)), url('images/top_movie_posters/jurassic-world-rebirth.jpg')">
+        <div class="hero-content">
+          <p class="eyebrow">YOUR NEXT MOVIE NIGHT STARTS HERE</p>
+          <h1>Book Your Movie<br>Tickets Online</h1>
+          <p class="hero-movie-title">Jurassic World Rebirth</p>
+          <p>Find your next favourite film, pick your seats, and enjoy the show.</p>
+          <a class="button button-primary" href="#movies">Explore Movies</a>
+        </div>
+      </div>
+      <div class="hero-dots" role="tablist" aria-label="Featured movies">
+        <button class="hero-dot active" type="button" data-hero-slide="0" aria-label="Show Superman" aria-selected="true"></button>
+        <button class="hero-dot" type="button" data-hero-slide="1" aria-label="Show F1" aria-selected="false"></button>
+        <button class="hero-dot" type="button" data-hero-slide="2" aria-label="Show Jurassic World Rebirth" aria-selected="false"></button>
+      </div>
+    </section>
+
+    <section class="section page-width" id="movies">
+      <div class="section-heading">
+        <div><p class="eyebrow">NOW SHOWING</p><h2>Choose your movie</h2></div>
+        <p>All tickets are ₹150 per seat</p>
+      </div>
+      <div class="movie-grid">
+        <article class="movie-card">
+          <img src="images/movie_posters/superman.jpg" alt="Superman movie poster">
+          <div class="movie-info">
+            <h3>Superman</h3><p>Action · Science Fiction</p>
+            <div class="movie-bottom"><span>₹150 <small>/ ticket</small></span><button class="button button-primary book-button" data-movie="superman">Book Now</button></div>
+          </div>
+        </article>
+        <article class="movie-card">
+          <img src="images/movie_posters/f1.jpg" alt="F1 movie poster">
+          <div class="movie-info">
+            <h3>F1</h3><p>Drama · Sports</p>
+            <div class="movie-bottom"><span>₹150 <small>/ ticket</small></span><button class="button button-primary book-button" data-movie="f1">Book Now</button></div>
+          </div>
+        </article>
+        <article class="movie-card">
+          <img src="images/movie_posters/jurassic-world-rebirth.jpg" alt="Jurassic World Rebirth movie poster">
+          <div class="movie-info">
+            <h3>Jurassic World Rebirth</h3><p>Action · Adventure</p>
+            <div class="movie-bottom"><span>₹150 <small>/ ticket</small></span><button class="button button-primary book-button" data-movie="jurassic-world-rebirth">Book Now</button></div>
+          </div>
+        </article>
+        <article class="movie-card">
+          <img src="images/movie_posters/mission-impossible.jpg" alt="Mission: Impossible - The Final Reckoning movie poster">
+          <div class="movie-info">
+            <h3>Mission: Impossible - The Final Reckoning</h3><p>Action · Thriller</p>
+            <div class="movie-bottom"><span>₹150 <small>/ ticket</small></span><button class="button button-primary book-button" data-movie="mission-impossible">Book Now</button></div>
+          </div>
+        </article>
+        <article class="movie-card">
+          <img src="images/movie_posters/fantastic-four.jpg" alt="The Fantastic Four: First Steps movie poster">
+          <div class="movie-info">
+            <h3>The Fantastic Four: First Steps</h3><p>Action · Adventure</p>
+            <div class="movie-bottom"><span>₹150 <small>/ ticket</small></span><button class="button button-primary book-button" data-movie="fantastic-four">Book Now</button></div>
+          </div>
+        </article>
+        <article class="movie-card">
+          <img src="images/movie_posters/sinners.jpg" alt="Sinners movie poster">
+          <div class="movie-info">
+            <h3>Sinners</h3><p>Horror · Thriller</p>
+            <div class="movie-bottom"><span>₹150 <small>/ ticket</small></span><button class="button button-primary book-button" data-movie="sinners">Book Now</button></div>
+          </div>
+        </article>
+        <article class="movie-card">
+          <img src="images/movie_posters/minecraft.jpg" alt="A Minecraft Movie poster">
+          <div class="movie-info">
+            <h3>A Minecraft Movie</h3><p>Adventure · Comedy</p>
+            <div class="movie-bottom"><span>₹150 <small>/ ticket</small></span><button class="button button-primary book-button" data-movie="minecraft">Book Now</button></div>
+          </div>
+        </article>
+        <article class="movie-card">
+          <img src="images/movie_posters/lilo-and-stitch.jpg" alt="Lilo and Stitch movie poster">
+          <div class="movie-info">
+            <h3>Lilo &amp; Stitch</h3><p>Adventure · Family</p>
+            <div class="movie-bottom"><span>₹150 <small>/ ticket</small></span><button class="button button-primary book-button" data-movie="lilo-and-stitch">Book Now</button></div>
+          </div>
+        </article>
+        <article class="movie-card">
+          <img src="images/movie_posters/how-to-train-your-dragon.jpg" alt="How to Train Your Dragon movie poster">
+          <div class="movie-info">
+            <h3>How to Train Your Dragon</h3><p>Fantasy · Adventure</p>
+            <div class="movie-bottom"><span>₹150 <small>/ ticket</small></span><button class="button button-primary book-button" data-movie="how-to-train-your-dragon">Book Now</button></div>
+          </div>
+        </article>
+        <article class="movie-card">
+          <img src="images/movie_posters/thunderbolts.jpg" alt="Thunderbolts movie poster">
+          <div class="movie-info">
+            <h3>Thunderbolts*</h3><p>Action · Adventure</p>
+            <div class="movie-bottom"><span>₹150 <small>/ ticket</small></span><button class="button button-primary book-button" data-movie="thunderbolts">Book Now</button></div>
+          </div>
+        </article>
+      </div>
+      <nav class="movie-pagination" aria-label="Movie pages">
+        <button class="pagination-button" type="button" data-movie-page-direction="-1" aria-label="Previous movie page">‹</button>
+        <div class="pagination-pages" id="movie-pagination-pages"></div>
+        <button class="pagination-button" type="button" data-movie-page-direction="1" aria-label="Next movie page">›</button>
+      </nav>
+    </section>
+
+    <section class="info-section" id="about">
+      <div class="page-width info-layout">
+        <div>
+          <p class="eyebrow">ABOUT CINEBOOK</p>
+          <h2>Good movies. Great memories.</h2>
+          <p>CineBook is a simple movie ticket booking demo. Choose a film, select your seats, and confirm a simulated booking in just a few steps.</p>
+        </div>
+        <div class="info-contact" id="contact">
+          <p class="eyebrow">GET IN TOUCH</p>
+          <h2>Contact CineBook</h2>
+          <p>Email: support@cinebook.example</p>
+          <p>Phone: +91 00000 00000</p>
+          <p>Address: 123 Movie Lane, Cine City</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="page-width"><span>© 2026 CineBook</span></div>
+  </footer>
+</body>
+</html>

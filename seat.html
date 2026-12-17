@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Select Seats | CineBook</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="seats">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">C</span> CineBook</a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a class="active" href="index.html#movies">Movies</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+  </header>
+  <main class="page-width booking-page">
+    <div class="steps"><span class="step active">1 <b>Seats</b></span><i></i><span class="step">2 <b>Payment</b></span><i></i><span class="step">3 <b>Ticket</b></span></div>
+    <section class="booking-layout">
+      <div class="panel seat-panel">
+        <p class="eyebrow">SELECT YOUR SEATS</p>
+        <h1 id="seat-movie-name">Choose your movie</h1>
+        <div class="show-options">
+          <label>Show date<input type="date" id="show-date"></label>
+          <label>Show time<select id="show-time"><option>10:00 AM</option><option>1:30 PM</option><option>6:00 PM</option><option>9:30 PM</option></select></label>
+        </div>
+        <div class="screen">SCREEN</div>
+        <div class="seat-grid" id="seat-grid" aria-label="Cinema seats"></div>
+        <div class="seat-legend">
+          <span><i class="seat-sample available"></i> Available</span>
+          <span><i class="seat-sample selected"></i> Selected</span>
+          <span><i class="seat-sample booked"></i> Booked</span>
+        </div>
+      </div>
+      <aside class="panel summary-panel">
+        <p class="eyebrow">YOUR BOOKING</p>
+        <h2>Order summary</h2>
+        <div class="summary-row"><span>Movie</span><strong id="summary-movie">-</strong></div>
+        <div class="summary-row"><span>Selected seats</span><strong id="selected-seats">None</strong></div>
+        <div class="summary-row"><span>Price per seat</span><strong>₹150</strong></div>
+        <div class="summary-total"><span>Total amount</span><strong id="seat-total">₹0</strong></div>
+        <button class="button button-primary button-wide" id="continue-button">Continue to Payment</button>
+        <a class="back-link" href="index.html">← Choose another movie</a>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>

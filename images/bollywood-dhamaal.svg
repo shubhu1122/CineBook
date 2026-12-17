@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs><linearGradient id="party" x2="0" y2="1"><stop stop-color="#fc974c"/><stop offset=".6" stop-color="#ef5269"/><stop offset="1" stop-color="#6341a4"/></linearGradient></defs>
+  <rect width="400" height="600" fill="url(#party)"/>
+  <circle cx="96" cy="180" r="58" fill="#ffe17f"/><circle cx="300" cy="245" r="82" fill="#73d5d0"/>
+  <path d="m45 330 85-54 74 68 75-91 76 74v273H45Z" fill="#39326e"/>
+  <path d="m0 440 90-59 70 73 85-64 70 51 85-66v225H0Z" fill="#241f48"/>
+  <path d="m200 115 10 25 27 2-21 17 7 26-23-14-23 14 7-26-21-17 27-2Z" fill="#fff1b1"/>
+  <circle cx="340" cy="100" r="7" fill="#fff1b1"/><circle cx="55" cy="285" r="6" fill="#fff1b1"/><circle cx="320" cy="365" r="5" fill="#fff1b1"/>
+  <text x="200" y="500" fill="#fff5d8" font-family="Arial,sans-serif" font-size="56" font-weight="700" text-anchor="middle" letter-spacing="6">DHAMAAL</text>
+  <text x="200" y="555" fill="#ffe17f" font-family="Arial,sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="8">4</text>
+</svg>

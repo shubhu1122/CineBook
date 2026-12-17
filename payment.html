@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment | CineBook</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="payment">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">C</span> CineBook</a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a class="active" href="index.html#movies">Movies</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+  </header>
+  <main class="page-width booking-page">
+    <div class="steps"><span class="step done">1 <b>Seats</b></span><i></i><span class="step active">2 <b>Payment</b></span><i></i><span class="step">3 <b>Ticket</b></span></div>
+    <section class="booking-layout payment-layout">
+      <div class="panel">
+        <p class="eyebrow">PAYMENT METHOD</p>
+        <h1>Choose how to pay</h1>
+        <p class="muted">This is a demo. No real payment will be processed.</p>
+        <div class="payment-options">
+          <label class="payment-option"><input type="radio" name="payment-method" value="UPI" checked><span class="payment-icon">UPI</span><span><strong>UPI</strong><small>Pay using a UPI app</small></span></label>
+          <label class="payment-option"><input type="radio" name="payment-method" value="Debit Card"><span class="payment-icon">DC</span><span><strong>Debit Card</strong><small>Use your debit card</small></span></label>
+          <label class="payment-option"><input type="radio" name="payment-method" value="Credit Card"><span class="payment-icon">CC</span><span><strong>Credit Card</strong><small>Use your credit card</small></span></label>
+          <label class="payment-option"><input type="radio" name="payment-method" value="Cash at Counter"><span class="payment-icon">₹</span><span><strong>Cash at Counter</strong><small>Pay when you arrive</small></span></label>
+        </div>
+      </div>
+      <aside class="panel summary-panel">
+        <p class="eyebrow">TICKET DETAILS</p>
+        <h2 id="payment-movie">Movie</h2>
+        <div class="summary-row"><span>Date</span><strong id="payment-date">-</strong></div>
+        <div class="summary-row"><span>Show time</span><strong id="payment-time">-</strong></div>
+        <div class="summary-row"><span>Seats</span><strong id="payment-seats">-</strong></div>
+        <div class="summary-total"><span>Total amount</span><strong id="payment-total">₹0</strong></div>
+        <button class="button button-primary button-wide" id="confirm-button">Confirm Booking</button>
+        <p class="demo-note">Demo booking only — no money will be charged.</p>
+        <a class="back-link" href="seat.html">← Back to seat selection</a>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>

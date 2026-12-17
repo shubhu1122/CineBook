@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs><linearGradient id="night" x2="0" y2="1"><stop stop-color="#101923"/><stop offset=".55" stop-color="#314354"/><stop offset="1" stop-color="#131a25"/></linearGradient></defs>
+  <rect width="400" height="600" fill="url(#night)"/>
+  <circle cx="200" cy="260" r="125" fill="none" stroke="#d7bb80" stroke-width="3" opacity=".75"/>
+  <circle cx="200" cy="260" r="82" fill="none" stroke="#d7bb80" stroke-width="2" opacity=".6"/>
+  <path d="M200 120v280M60 260h280M100 160l200 200M300 160 100 360" stroke="#d7bb80" stroke-width="2" opacity=".5"/>
+  <path d="M0 415 90 370l60 36 57-89 70 82 66-59 57 42v218H0Z" fill="#1b222d"/>
+  <path d="M160 600V450h80v150" fill="#11161e"/><circle cx="200" cy="452" r="9" fill="#d7bb80"/>
+  <text x="200" y="515" fill="#f1e4c4" font-family="Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle" letter-spacing="4">DRISHYAM</text>
+  <text x="200" y="555" fill="#d7bb80" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="3">THE CONCLUSION</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs><linearGradient id="moonlight" x2="0" y2="1"><stop stop-color="#151b32"/><stop offset=".62" stop-color="#35445a"/><stop offset="1" stop-color="#171a27"/></linearGradient></defs>
+  <rect width="400" height="600" fill="url(#moonlight)"/>
+  <circle cx="280" cy="170" r="76" fill="#e6d9aa" opacity=".92"/>
+  <path d="M0 365 88 300l76 62 70-102 75 82 91-69v327H0Z" fill="#222b37"/>
+  <path d="M88 600V325l112-88 112 88v275Z" fill="#151a25"/>
+  <path d="M148 600V400l52-61 52 61v200Z" fill="#313548"/>
+  <rect x="113" y="365" width="36" height="52" fill="#e0b56d"/><rect x="251" y="365" width="36" height="52" fill="#e0b56d"/>
+  <path d="M92 325 200 239l108 86M40 190l48 48m272-48-48 48" fill="none" stroke="#d7cfb1" stroke-width="5" opacity=".55"/>
+  <text x="200" y="515" fill="#f3e7c7" font-family="Arial,sans-serif" font-size="37" font-weight="700" text-anchor="middle" letter-spacing="3">BHOOTH</text>
+  <text x="200" y="558" fill="#e6c779" font-family="Arial,sans-serif" font-size="35" font-weight="700" text-anchor="middle" letter-spacing="3">BANGLA</text>
+</svg>

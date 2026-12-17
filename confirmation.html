@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Ticket | CineBook</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="confirmation">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">C</span> CineBook</a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#movies">Movies</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+  </header>
+  <main class="page-width confirmation-page">
+    <section class="success-heading">
+      <div class="success-icon">✓</div>
+      <p class="eyebrow">ALL SET</p>
+      <h1>Booking Successful!</h1>
+      <p>Your movie night is waiting. Here is your ticket.</p>
+    </section>
+    <section class="ticket panel">
+      <div class="ticket-top"><div><p class="eyebrow">CINEBOOK E-TICKET</p><h2 id="ticket-movie">Movie title</h2></div><div class="booking-id">BOOKING ID<strong id="booking-id">CB-000000</strong></div></div>
+      <div class="ticket-details">
+        <div><span>DATE</span><strong id="ticket-date">-</strong></div>
+        <div><span>SHOW TIME</span><strong id="ticket-time">-</strong></div>
+        <div><span>SEATS</span><strong id="ticket-seats">-</strong></div>
+        <div><span>PAYMENT</span><strong id="ticket-payment">-</strong></div>
+        <div class="ticket-amount"><span>TOTAL PAID</span><strong id="ticket-total">₹0</strong></div>
+      </div>
+      <p class="ticket-note">Please arrive a little early and show this booking ID at the cinema.</p>
+    </section>
+    <div class="confirmation-actions"><button class="button button-outline" id="print-button">Print Ticket</button><a class="button button-primary" href="index.html">Back to Home</a></div>
+  </main>
+</body>
+</html>

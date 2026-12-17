@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#18212d"/><stop offset=".55" stop-color="#81523f"/><stop offset="1" stop-color="#161316"/></linearGradient></defs>
+  <rect width="400" height="600" fill="url(#bg)"/><circle cx="200" cy="250" r="88" fill="#e69a5e" opacity=".8"/>
+  <path d="m0 430 68-72 48 34 56-125 61 138 43-82 68 80 56-52v249H0Z" fill="#211c20"/>
+  <path d="M190 252h20v185h-20zM153 315h94v20h-94z" fill="#141317"/><path d="m200 205 15 50h-30z" fill="#141317"/>
+  <text x="200" y="510" fill="#f3e5d6" font-family="Arial,sans-serif" font-size="32" font-weight="700" text-anchor="middle">THE LAST</text><text x="200" y="550" fill="#f3e5d6" font-family="Arial,sans-serif" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="4">KINGDOM</text>
+</svg>

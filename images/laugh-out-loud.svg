@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#ffb02e"/><stop offset="1" stop-color="#ef4a57"/></linearGradient></defs>
+  <rect width="400" height="600" fill="url(#bg)"/><circle cx="200" cy="260" r="145" fill="#ffe59a"/>
+  <circle cx="150" cy="225" r="13" fill="#33232a"/><circle cx="250" cy="225" r="13" fill="#33232a"/><path d="M125 285q75 100 150 0" fill="none" stroke="#33232a" stroke-width="15" stroke-linecap="round"/>
+  <path d="M35 100 75 65m250 40 40-35M55 400l-35 22m325-15 35 22" stroke="#fff4cc" stroke-width="10" stroke-linecap="round"/>
+  <text x="200" y="490" fill="#41232b" font-family="Arial,sans-serif" font-size="45" font-weight="900" text-anchor="middle" letter-spacing="3">LAUGH</text><text x="200" y="540" fill="#41232b" font-family="Arial,sans-serif" font-size="42" font-weight="900" text-anchor="middle" letter-spacing="2">OUT LOUD</text>
+</svg>

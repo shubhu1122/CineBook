@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#101b2c"/><stop offset=".65" stop-color="#334559"/><stop offset="1" stop-color="#090e18"/></linearGradient></defs>
+  <rect width="400" height="600" fill="url(#bg)"/><circle cx="200" cy="225" r="120" fill="#9ec4d0" opacity=".14"/>
+  <path d="M75 340 200 155l125 185v190H75Z" fill="#141b25" stroke="#8ba4b4" stroke-width="4"/><path d="M160 530V350q40-65 80 0v180" fill="#273340"/>
+  <circle cx="200" cy="280" r="33" fill="none" stroke="#e9b86f" stroke-width="7"/><path d="m224 304 42 46" stroke="#e9b86f" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#d8ecf1"><circle cx="55" cy="130" r="2"/><circle cx="340" cy="95" r="2"/><circle cx="320" cy="270" r="2"/></g>
+  <text x="200" y="495" fill="#e7edf0" font-family="Arial,sans-serif" font-size="35" font-weight="700" text-anchor="middle">THE HIDDEN</text><text x="200" y="540" fill="#e7edf0" font-family="Arial,sans-serif" font-size="35" font-weight="700" text-anchor="middle" letter-spacing="4">TRUTH</text>
+</svg>

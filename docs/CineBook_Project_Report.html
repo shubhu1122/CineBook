@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CineBook Project Report</title>
+<style>
+  @page { size: A4; margin: 15mm 20mm 22mm 30mm; }
+  body { font-family: "Times New Roman", serif; font-size: 12pt; line-height: 1.5; color: #111; }
+  h1, h2, h3 { font-family: "Times New Roman", serif; }
+  h1 { font-size: 14pt; text-align: center; }
+  h2 { font-size: 14pt; margin-top: 16pt; margin-bottom: 7pt; }
+  h3 { font-size: 12pt; margin-top: 12pt; margin-bottom: 5pt; }
+  p { text-align: justify; margin: 0 0 8pt; }
+  ul, ol { margin-top: 4pt; margin-bottom: 8pt; }
+  li { margin-bottom: 3pt; }
+  table { width: 100%; border-collapse: collapse; margin: 8pt 0 12pt; font-size: 11pt; line-height: 1.25; }
+  th, td { border: 1px solid #444; padding: 5pt 6pt; vertical-align: top; }
+  th { background: #e9edf2; text-align: left; }
+  .cover { height: 245mm; text-align: center; page-break-after: always; }
+  .cover .institution { margin-top: 24mm; font-size: 17pt; font-weight: bold; line-height: 1.35; }
+  .cover .project-label { margin-top: 27mm; font-size: 18pt; font-weight: bold; }
+  .cover .project-title { margin-top: 8mm; font-size: 23pt; font-weight: bold; color: #8d1d2b; }
+  .cover .degree { margin: 16mm auto 0; max-width: 150mm; font-size: 14pt; font-weight: bold; }
+  .cover .student { margin-top: 17mm; font-size: 14pt; }
+  .cover .guide { margin-top: 14mm; font-size: 14pt; }
+  .front-page { page-break-after: always; min-height: 240mm; }
+  .center { text-align: center; }
+  .signature { margin-top: 22mm; }
+  .toc li { margin-bottom: 4pt; }
+  .chapter { page-break-before: always; }
+  .figure { text-align: center; margin: 10pt 0 15pt; page-break-inside: avoid; }
+  .figure img { width: 100%; height: auto; }
+  .figure figcaption { margin-top: 4pt; font-size: 10pt; font-style: italic; }
+  .screen-figure { page-break-before: always; }
+  .screen-figure img { width: 100%; height: auto; }
+  .small { font-size: 10pt; }
+  .note { border-left: 3px solid #8d1d2b; padding: 5pt 9pt; margin: 8pt 0; }
+  .no-break { page-break-inside: avoid; }
+  a { color: #111; }
+</style>
+</head>
+<body>
+
+<section class="cover">
+  <div class="institution">
+    BHARATI VIDYAPEETH (DEEMED TO BE UNIVERSITY), PUNE<br>
+    CENTRE FOR DISTANCE AND ONLINE EDUCATION (CDOE)<br>
+    SCHOOL OF ONLINE EDUCATION
+  </div>
+  <div class="project-label">PROJECT REPORT<br>ON</div>
+  <div class="project-title">“CineBook: Online Movie Ticket Booking System”</div>
+  <div class="degree">
+    Submitted in Partial Fulfilment of the Requirements for the Award of Degree of<br>
+    Bachelor of Computer Applications (Online Mode)<br>
+    Academic Year 2025–2026
+  </div>
+  <div class="student">
+    <strong>Submitted by</strong><br>
+    [Student Name]<br>
+    PRN No.: [Enter PRN]
+  </div>
+  <div class="guide">
+    <strong>Guided by</strong><br>
+    [Project Guide Name]
+  </div>
+</section>
+
+<section class="front-page">
+  <h1>Declaration</h1>
+  <p>The project report entitled “CineBook: Online Movie Ticket Booking System”, submitted to Bharati Vidyapeeth (Deemed to be University), Centre for Distance and Online Education, School of Online Education, Pune, in partial fulfilment of the requirements for the award of the degree of BCA (Online Mode), is an original work carried out by me under the guidance of [Project Guide Name]. The matter embodied in this project is a genuine work done by me to the best of my knowledge and belief and has not been submitted before, neither to this University nor to any other University for the fulfilment of the requirement of any course of study.</p>
+  <div class="signature">
+    <p>Signature (scan and paste): ______________________________</p>
+    <p>Name of the Student: [Student Name]</p>
+    <p>PRN No.: [Enter PRN]</p>
+    <p>Date: ____________________</p>
+  </div>
+</section>
+
+<section class="front-page">
+  <h1>Acknowledgement</h1>
+  <p>Apart from my efforts, the successful completion of this project depends on the guidance and encouragement of others. I take this opportunity to express my gratitude to the people who have supported me during the completion of this project.</p>
+  <p>I am gratefully indebted to my project guide, [Project Guide Name], for sincere guidance, valuable suggestions and support throughout the project.</p>
+  <p>I also thank the Centre for Distance and Online Education, Pune, and the School of Online Education for providing me with the opportunity to undertake this Minor Project-I.</p>
+  <div class="signature">
+    <p>Signature (scan and paste): ______________________________</p>
+    <p>Name of the Student: [Student Name]</p>
+    <p>PRN No.: [Enter PRN]</p>
+  </div>
+</section>
+
+<section class="front-page">
+  <h1>Abstract</h1>
+  <p>CineBook is a client-side web application that demonstrates an online movie-ticket booking journey. A visitor can browse four sample movies, select a show date and time, choose seats, review a calculated ticket total, choose a simulated payment method, and view or print a booking confirmation. The interface is implemented with HTML, CSS and JavaScript and adapts to smaller screens.</p>
+  <p>The booking flow passes data between pages through the browser’s localStorage. Confirmed seats are recorded under a key for a particular movie, date and show time, so the same browser can display those seats as unavailable on a later visit. The application is an educational demonstration: it has no server, user accounts, central database, live seat inventory or payment gateway. Its purpose is to illustrate page design, client-side interaction, simple data handling and a complete front-end workflow.</p>
+  <p><strong>Keywords:</strong> movie ticket booking, web application, HTML, CSS, JavaScript, localStorage, responsive design.</p>
+</section>
+
+<section class="front-page">
+  <h1>Table of Contents</h1>
+  <ol class="toc">
+    <li>Chapter 1: Introduction — project overview, need, objectives and importance.</li>
+    <li>Chapter 2: System Analysis — feasibility, requirements and platform.</li>
+    <li>Chapter 3: System Design — methodology, data, screens and report output.</li>
+    <li>Chapter 4: Testing — methodology, unit, module and system testing.</li>
+    <li>Chapter 5: Conclusion and References — conclusion, limitations, future scope and bibliography.</li>
+  </ol>
+  <p class="small">The page numbers in the final copy may be added after the report is reviewed and formatted by the student and project guide.</p>
+</section>
+
+<section class="chapter">
+  <h1>CHAPTER 1: INTRODUCTION</h1>
+  <h2>1.1 Introduction about Project</h2>
+  <p>CineBook is a web-based prototype for browsing sample movies and reserving cinema seats. The interface presents a movie catalogue with poster artwork, genre labels and a fixed ticket price of ₹150 per seat. Selecting “Book Now” begins a guided sequence: seat selection, simulated payment and ticket confirmation. The user can choose a show date and one of four available show times, select seats from a five-row, eight-seat-per-row layout, and see the total update as the selection changes.</p>
+  <p>The project is built as a static front-end application. The home page is <em>index.html</em>; <em>seat.html</em>, <em>payment.html</em> and <em>confirmation.html</em> implement the subsequent stages. Shared behavior is in <em>script.js</em>, shared presentation is in <em>style.css</em>, and the sample poster assets are SVG files in the <em>images</em> folder. JavaScript uses the page’s <code>data-page</code> value to initialize the relevant screen.</p>
+
+  <h2>1.2 Need of Computerization of System</h2>
+  <p>A manual ticket-booking process typically requires a customer to ask about available movies and shows, select seats with assistance, calculate the fare and receive a ticket or confirmation. A computerized interface can make these steps visible in one guided process. A seat map makes the selection state easier to understand, and an automatically calculated total reduces arithmetic effort. A confirmation screen consolidates booking information in a printable format.</p>
+  <p>For this educational project, computerization is demonstrated at the browser level rather than through an operational cinema system. It provides an interactive model of the customer journey without requiring server infrastructure or real payment credentials.</p>
+
+  <h2>1.3 Proposed Software and Objectives</h2>
+  <p>The proposed software is a responsive, browser-run movie-booking demonstration. It is designed to accomplish the following objectives:</p>
+  <ul>
+    <li>Present four sample movie choices with category information and poster artwork.</li>
+    <li>Guide the visitor through movie, show, seat and payment-method selection.</li>
+    <li>Calculate the amount as the number of selected seats multiplied by ₹150.</li>
+    <li>Retain the in-progress booking and confirmed-seat state in browser localStorage.</li>
+    <li>Display a confirmation ticket with a generated booking identifier and a print action.</li>
+    <li>Use responsive layouts and clear visual states for available, selected and booked seats.</li>
+  </ul>
+
+  <h2>1.4 Importance of the Work</h2>
+  <p>The project demonstrates the design and development of a multi-page web application using the technologies specified in the Minor Project-I guidelines. It combines semantic page structure, responsive styling, DOM event handling, client-side validation, browser storage and a coherent screen-to-screen workflow. It also distinguishes a simulated front-end transaction from a real commercial booking, helping define the scope and limitations of the prototype.</p>
+</section>
+
+<section class="chapter">
+  <h1>CHAPTER 2: SYSTEM ANALYSIS</h1>
+  <h2>2.1 Feasibility Study of the Project</h2>
+  <table>
+    <tr><th>Feasibility type</th><th>Assessment for CineBook</th></tr>
+    <tr><td>Technical</td><td>Feasible as a static website. HTML, CSS and JavaScript run in current desktop and mobile browsers; the project does not require a framework, server or database for its demonstration.</td></tr>
+    <tr><td>Economic</td><td>Low-cost to develop and demonstrate because the source uses browser-native technologies and locally stored sample artwork. Hosting and payment processing are outside the current scope.</td></tr>
+    <tr><td>Operational</td><td>The workflow is simple for a visitor to follow: browse, select seats, review a summary, choose a demo payment method and view a ticket. The interface does not manage staff or cinema operations.</td></tr>
+    <tr><td>Schedule</td><td>The limited, client-side feature set is suitable for an individual semester project and can be developed incrementally by page and feature.</td></tr>
+    <tr><td>Legal and privacy</td><td>The prototype does not request personal identity, card or bank details and does not transmit booking data to a server. Sample artwork is included with the project. A production deployment would require review of content rights, privacy and payment obligations.</td></tr>
+  </table>
+
+  <h2>2.2 Requirement Analysis</h2>
+  <h3>Problem statement</h3>
+  <p>Design and implement an understandable web interface that demonstrates the essential steps of booking sample movie tickets online, including movie browsing, show selection, seat selection, fare calculation and confirmation, using HTML, JavaScript and CSS.</p>
+
+  <h3>Functional requirements</h3>
+  <table>
+    <tr><th>ID</th><th>Requirement</th></tr>
+    <tr><td>FR-01</td><td>Display the movie catalogue and allow the visitor to start booking for a selected movie.</td></tr>
+    <tr><td>FR-02</td><td>Require a valid movie choice before displaying its seat-selection page.</td></tr>
+    <tr><td>FR-03</td><td>Allow a show date and one of the listed show times to be selected.</td></tr>
+    <tr><td>FR-04</td><td>Render 40 seats (five rows by eight seats) and distinguish available, selected and previously booked seats.</td></tr>
+    <tr><td>FR-05</td><td>Update the selected-seat list and total amount when seats are selected or deselected.</td></tr>
+    <tr><td>FR-06</td><td>Prevent progression when no seat has been selected and explain the required action.</td></tr>
+    <tr><td>FR-07</td><td>Show booking details and let the visitor choose one of the simulated payment methods.</td></tr>
+    <tr><td>FR-08</td><td>On confirmation, generate a booking identifier, retain the booking, mark seats booked in the browser, and display a ticket.</td></tr>
+    <tr><td>FR-09</td><td>Provide a print action for the confirmation ticket and a return path to the home page.</td></tr>
+  </table>
+
+  <h3>Non-functional requirements</h3>
+  <ul>
+    <li><strong>Usability:</strong> Keep the booking stages and current summary visible and use descriptive button and field labels.</li>
+    <li><strong>Compatibility:</strong> Use standard browser features and avoid build steps or framework dependencies.</li>
+    <li><strong>Responsiveness:</strong> Reflow the movie cards and booking panels for narrower screens using CSS media queries.</li>
+    <li><strong>Performance:</strong> Use local assets and client-side code; no application-server round trips are required for the prototype.</li>
+    <li><strong>Persistence:</strong> Retain the demo booking state in the same browser profile through localStorage.</li>
+    <li><strong>Security and integrity:</strong> Treat all client-side state as demonstration data. It is not authoritative, protected or safe for real transactions.</li>
+  </ul>
+
+  <h2>2.3 Choice of Platform, Software and Hardware</h2>
+  <h3>2.3.1 Software used</h3>
+  <ul>
+    <li><strong>HTML5:</strong> Structures the home, seat-selection, payment and confirmation pages.</li>
+    <li><strong>CSS3:</strong> Defines the dark visual theme, responsive grid and booking/ticket layouts, interactive states and print styles.</li>
+    <li><strong>JavaScript:</strong> Handles page initialization, selection, calculations, navigation, localStorage and ticket rendering.</li>
+    <li><strong>Web browser:</strong> Runs and renders the application and provides localStorage and print functionality.</li>
+    <li><strong>Code editor:</strong> Any text editor or IDE capable of editing HTML, CSS and JavaScript can be used.</li>
+  </ul>
+  <h3>2.3.2 Hardware used</h3>
+  <p>Development and demonstration require a general-purpose computer with a modern web browser, keyboard and pointing device. A display of at least 1366 × 768 pixels is suitable for the desktop layout; the responsive layout can also be viewed on a smartphone. No dedicated server hardware is required for local use. An internet connection is only needed if the project is hosted or external resources are added; the supplied application assets are local.</p>
+</section>
+
+<section class="chapter">
+  <h1>CHAPTER 3: SYSTEM DESIGN</h1>
+  <h2>3.1 Design Methodology</h2>
+  <p>The application follows a small, page-oriented design. Each HTML document represents a stage of the workflow and shares the same stylesheet and JavaScript file. A <code>data-page</code> attribute selects the initialization routine, which keeps the page logic in one script while avoiding setup for elements that are not present on the current screen. The user progresses through explicit page navigation, and the current movie and booking details are carried in browser storage.</p>
+  <h3>Data flow diagram</h3>
+  <p>The context diagram shows the user exchanging movie/show choices and booking actions with the CineBook interface. The browser’s localStorage supplies the prototype’s persistence for the current booking and the reserved-seat list.</p>
+  <figure class="figure"><img src="report-assets/dfd.png" alt="CineBook context data flow diagram"><figcaption>Figure 3.1: Context-level data flow for the CineBook browser application.</figcaption></figure>
+
+  <h3>Use-case diagram</h3>
+  <p>The primary actor is the moviegoer. The visitor browses movies, selects a show and seats, reviews the total, chooses a simulated payment method, confirms the booking and may print the resulting ticket.</p>
+  <figure class="figure"><img src="report-assets/usecase.png" alt="CineBook use case diagram"><figcaption>Figure 3.2: Main moviegoer use cases supported by the prototype.</figcaption></figure>
+
+  <h3>Menu and navigation design</h3>
+  <table>
+    <tr><th>Page / menu item</th><th>Purpose and navigation</th></tr>
+    <tr><td>Home</td><td>Brand link returns to <em>index.html</em>; the page has anchors to Movies, About and Contact.</td></tr>
+    <tr><td>Movies</td><td>Displays the four sample film cards. “Book Now” stores the selected movie ID and opens seat selection.</td></tr>
+    <tr><td>Seat selection</td><td>Provides show date/time controls, seat grid, live summary and a return-to-movies link.</td></tr>
+    <tr><td>Payment</td><td>Offers UPI, debit card, credit card and cash-at-counter as simulated choices; provides a back link.</td></tr>
+    <tr><td>Ticket / confirmation</td><td>Displays booking details with Print Ticket and Back to Home actions.</td></tr>
+  </table>
+
+  <h2>3.2 Database Design</h2>
+  <p>The current version has no server-side or relational database. It uses the browser Web Storage API, which stores string values for the current origin and browser profile. Objects and arrays are serialized as JSON. The following logical relationship diagram describes the data concepts; it is not a claim that relational tables exist in the implementation.</p>
+  <figure class="figure"><img src="report-assets/erd.png" alt="Logical entity relationship diagram for CineBook data"><figcaption>Figure 3.3: Logical data relationships represented through browser localStorage keys.</figcaption></figure>
+
+  <h3>Storage design and data dictionary</h3>
+  <table>
+    <tr><th>Storage key / entity</th><th>Data type</th><th>Fields / meaning</th><th>Lifecycle</th></tr>
+    <tr><td><code>cinebookMovieId</code></td><td>String</td><td>Selected movie key: starlight, kingdom, laugh or truth.</td><td>Written when “Book Now” is selected; read by seat selection.</td></tr>
+    <tr><td><code>cinebookBooking</code></td><td>JSON object</td><td><code>movieId</code>, <code>movieName</code>, <code>date</code>, <code>time</code>, <code>seats</code> array and <code>total</code>.</td><td>Written before opening payment; read during payment; removed after confirmation.</td></tr>
+    <tr><td><code>cinebookLastBooking</code></td><td>JSON object</td><td>Booking fields plus <code>paymentMethod</code> and generated <code>bookingId</code>.</td><td>Written on confirmation; read to render the ticket.</td></tr>
+    <tr><td><code>cinebookBooked_&lt;movieId&gt;_&lt;date&gt;_&lt;time&gt;</code></td><td>JSON array of strings</td><td>Seat identifiers such as B3 and B4 for one movie/date/show-time combination.</td><td>Read to disable booked seats and updated after a simulated confirmation.</td></tr>
+  </table>
+  <p><strong>Logical attributes:</strong> a Movie has an ID, display name and poster path. A Booking has a generated ID, movie, show date/time, selected seat identifiers, total and payment-method label. A show’s booked-seat state is identified by movie ID, date and time. The prototype does not enforce foreign keys, transactions, access control or concurrent updates. Its localStorage state is user-editable and local to one browser profile.</p>
+
+  <h2>3.3 Screen Design</h2>
+  <p>The interface uses a dark background with high-contrast text, red primary actions and green seat-selection indicators. The following figures are screenshots of the running project. The booking screenshots show an illustrative two-seat flow for Starlight Run on 5 December 2026; the amount is ₹300 at ₹150 per seat. Payment is simulated and no money is charged.</p>
+  <figure class="figure screen-figure"><img src="report-assets/home.png" alt="CineBook home page showing the hero banner and movie cards"><figcaption>Figure 3.4: Home screen with movie catalogue and fixed per-ticket price.</figcaption></figure>
+  <figure class="figure screen-figure"><img src="report-assets/seats.png" alt="CineBook seat selection screen with two seats selected"><figcaption>Figure 3.5: Seat selection screen showing the seat map and live order summary.</figcaption></figure>
+  <figure class="figure screen-figure"><img src="report-assets/payment.png" alt="CineBook payment screen showing simulated payment methods and booking summary"><figcaption>Figure 3.6: Payment-method screen and booking summary; no real payment gateway is connected.</figcaption></figure>
+  <figure class="figure screen-figure"><img src="report-assets/confirmation.png" alt="CineBook booking confirmation screen showing the printable ticket"><figcaption>Figure 3.7: Confirmation screen with booking identifier and print action.</figcaption></figure>
+
+  <h2>3.4 Report Design</h2>
+  <p>The principal output report is the on-screen booking confirmation (e-ticket). It summarizes the transaction details entered during the flow and provides a print action. The layout groups the movie and booking ID at the top, then the date, show time, seats, payment label and total. A short arrival reminder appears below the ticket details.</p>
+  <table>
+    <tr><th>Sample output field</th><th>Illustrative value</th></tr>
+    <tr><td>Movie</td><td>Starlight Run</td></tr>
+    <tr><td>Booking ID</td><td>CB-[generated at confirmation]</td></tr>
+    <tr><td>Date and show time</td><td>5 Dec 2026; 10:00 AM</td></tr>
+    <tr><td>Seats</td><td>B3, B4</td></tr>
+    <tr><td>Payment method</td><td>UPI (simulated)</td></tr>
+    <tr><td>Total</td><td>₹300</td></tr>
+  </table>
+  <p>The printable version uses the stylesheet’s print rules to remove the site navigation and action buttons and render a light ticket with dark text. The application does not generate downloadable invoices, email receipts or accounting reports.</p>
+</section>
+
+<section class="chapter">
+  <h1>CHAPTER 4: TESTING</h1>
+  <h2>4.1 Testing Methodology (Types)</h2>
+  <p>Testing was performed as a browser-based functional walkthrough of the static application. The screens were exercised in sequence, and the rendered state, navigation, calculated total, browser-persisted seat state and validation message were observed. This is manual functional testing; no automated unit-test suite, load test, security assessment or cross-browser certification is included in the repository.</p>
+  <ul>
+    <li><strong>Unit-level checks:</strong> Observe individual client-side behaviors such as seat generation, total calculation, date formatting and booking-ID generation through the user interface.</li>
+    <li><strong>Module testing:</strong> Exercise each page module and its transitions with the shared script and storage.</li>
+    <li><strong>System testing:</strong> Complete the end-to-end booking path and verify displayed ticket details and persisted seat availability.</li>
+    <li><strong>Responsive / print checks:</strong> The stylesheet contains narrow-screen layout rules and ticket print rules; a full matrix across browsers and devices remains recommended.</li>
+  </ul>
+
+  <h2>4.2 Unit Testing</h2>
+  <table>
+    <tr><th>Test ID</th><th>Unit / input</th><th>Expected result</th><th>Observed result</th></tr>
+    <tr><td>UT-01</td><td>Generate seat grid from five row labels and eight seat positions.</td><td>40 seat buttons display in rows A–E.</td><td>Passed in browser walkthrough.</td></tr>
+    <tr><td>UT-02</td><td>Select two available seats at ₹150 each.</td><td>Selected labels appear and total is ₹300.</td><td>Passed; displayed B3, B4 and ₹300.</td></tr>
+    <tr><td>UT-03</td><td>Continue with no selected seats.</td><td>Show “Please select at least one seat.” and remain on seat page.</td><td>Passed; validation alert observed.</td></tr>
+    <tr><td>UT-04</td><td>Format show date 2026-12-05 for display.</td><td>Readable local date is shown.</td><td>Passed; confirmation displayed 5 Dec 2026.</td></tr>
+  </table>
+
+  <h2>4.3 Module Testing</h2>
+  <table>
+    <tr><th>Module</th><th>Checks performed</th><th>Result</th></tr>
+    <tr><td>Home and movie selection</td><td>Loaded the home page, checked the movie cards, selected Starlight Run and entered seat selection.</td><td>Passed.</td></tr>
+    <tr><td>Seat selection and summary</td><td>Selected B3 and B4, checked the summary and total, then continued to payment.</td><td>Passed.</td></tr>
+    <tr><td>Payment and confirmation</td><td>Kept the default UPI option, confirmed the demo booking and checked ticket fields.</td><td>Passed.</td></tr>
+    <tr><td>Seat persistence</td><td>Returned to the same movie/show and checked the confirmed seats.</td><td>Passed; B3 and B4 were disabled for that show.</td></tr>
+  </table>
+
+  <h2>4.4 System Testing</h2>
+  <p>An end-to-end test was completed in a browser using a local web server. The flow covered movie selection, date and time, seat selection, amount calculation, simulated payment, confirmation display and the print-ticket control’s availability. The example booking used two seats at ₹150 each, yielding a total of ₹300. The confirmed seats were subsequently unavailable for the same movie/date/time in that browser profile.</p>
+  <p>The tests demonstrate the intended single-browser prototype behavior only. They do not prove that seats are reserved across users, devices or browser profiles. Concurrent bookings, storage clearing, malformed or edited localStorage, real payment processing and production security are not covered.</p>
+</section>
+
+<section class="chapter">
+  <h1>CHAPTER 5: CONCLUSION AND REFERENCES</h1>
+  <h2>5.1 Conclusion</h2>
+  <p>CineBook successfully demonstrates a visually structured, multi-page movie-ticket booking experience using HTML, CSS and JavaScript. The application connects movie selection, show configuration, seat selection, fare calculation, simulated payment and a printable confirmation. Browser storage carries the demo state between pages and retains booked-seat markers for the same browser. The project meets the educational objective of designing and developing an interactive front-end web application while making its non-production boundaries explicit.</p>
+
+  <h2>5.2 Limitations of System</h2>
+  <ul>
+    <li>There is no backend service or shared, centralized database.</li>
+    <li>Bookings and seat availability are local to one browser profile and can be cleared or edited by the user.</li>
+    <li>Two users on different devices can select the same seat; there is no concurrency control or atomic reservation.</li>
+    <li>Payment choices are labels for a simulation; no payment is processed and no sensitive payment data is collected.</li>
+    <li>The movie list, seat capacity, show times and ticket price are hard-coded sample data.</li>
+    <li>There is no user registration, authentication, cancellation, refund, email notification or administrative interface.</li>
+    <li>The booking identifier is generated client-side and is not guaranteed to be unique across separate browsers or devices.</li>
+  </ul>
+
+  <h2>5.3 Future Scope for Modification</h2>
+  <ul>
+    <li>Add a server-side API and database for centralized movie, show, booking and seat records.</li>
+    <li>Implement atomic seat holds, expiry, concurrency handling and booking cancellation.</li>
+    <li>Integrate a compliant payment provider through a secure server-side workflow; never handle card data in client-side demo code.</li>
+    <li>Add movie search, filters, locations, theatres, dynamic prices and administrator-managed show schedules.</li>
+    <li>Add accounts, booking history, email confirmation and accessible keyboard-focused interaction.</li>
+    <li>Expand automated tests and validate the application across browsers, devices and assistive technologies.</li>
+  </ul>
+
+  <h2>5.4 References / Bibliography</h2>
+  <ol>
+    <li>Project source code: <em>index.html</em>, <em>seat.html</em>, <em>payment.html</em>, <em>confirmation.html</em>, <em>script.js</em>, <em>style.css</em> and local SVG poster assets, CineBook project files.</li>
+    <li>MDN Web Docs, “Web Storage API.” <a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API">https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API</a>. Accessed 30 November 2026.</li>
+    <li>MDN Web Docs, “HTML: HyperText Markup Language.” <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">https://developer.mozilla.org/en-US/docs/Web/HTML</a>. Accessed 30 November 2026.</li>
+    <li>MDN Web Docs, “CSS: Cascading Style Sheets.” <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">https://developer.mozilla.org/en-US/docs/Web/CSS</a>. Accessed 30 November 2026.</li>
+    <li>ECMA International, “ECMA-262: ECMAScript Language Specification.” <a href="https://tc39.es/ecma262/">https://tc39.es/ecma262/</a>. Accessed 30 November 2026.</li>
+    <li>Bharati Vidyapeeth (Deemed to be University), Centre for Distance and Online Education, School of Online Education, “Guidelines for Students: BCA Sem-IV (CBCS 2023) Minor Project-I, Winter 2026 Examinations,” supplied project guideline document.</li>
+  </ol>
+  <p class="small"><strong>Before submission:</strong> Replace the student, PRN and guide placeholders; verify the academic year and project title with the allotted guide; add the required signature scans; review this draft with the guide and update it according to feedback. The declaration must only be signed if its statement is accurate for the student’s final work.</p>
+</section>
+
+</body>
+</html>

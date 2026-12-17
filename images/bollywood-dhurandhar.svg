@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#16131d"/><stop offset=".58" stop-color="#853b35"/><stop offset="1" stop-color="#ed9b58"/></linearGradient></defs>
+  <rect width="400" height="600" fill="url(#sky)"/>
+  <circle cx="200" cy="250" r="105" fill="#f3bd72" opacity=".8"/>
+  <path d="M0 350 70 290l62 54 72-112 73 113 62-59 61 47v267H0Z" fill="#2b2028"/>
+  <path d="M0 445h58v-70h48v102h50V350h55v127h48v-83h58v98h83v108H0Z" fill="#151720"/>
+  <path d="M45 0v600M355 0v600M0 75h400M0 520h400" stroke="#ffe0ad" stroke-width="2" opacity=".2"/>
+  <text x="200" y="515" fill="#fff1d8" font-family="Arial,sans-serif" font-size="29" font-weight="700" text-anchor="middle" letter-spacing="3">DHURANDHAR</text>
+  <text x="200" y="555" fill="#ffcc84" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="4">THE REVENGE</text>
+</svg>
